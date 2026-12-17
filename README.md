@@ -40,7 +40,7 @@ Pending :
 
 ╔Disclaimer════════════════════════════════════════╗
 
-Everything published in my repositories is provided "as is" for educational purposes only, without warranty of any kind. Any modifications or uses that allow for malicious intent are entirely outside of my control, and I accept no responsibility for how others alter or apply this code.
+All materials, source code, and documentation published within my repositories are provided strictly on an "as is" basis for educational and informational purposes only, without warranty of any kind, express or implied. Any subsequent modification, redistribution, or application of these materials for unauthorized or malicious purposes is entirely outside of my control and intent. Under no circumstances shall the author be held liable for any damages, losses, or legal consequences arising from the alteration or misuse of the contents provided herein.
 
 ╚════════════════════════════════════════Disclaimer╝
 <!---
